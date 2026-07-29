@@ -2,7 +2,16 @@ header {
     background-color: black;
     text-align: center;
     text-decoration: none;
-    color: white;
+    color: red;
+}
+.Header {
+    min-width: 100%;
+    background-color: black;
+    display: flex;
+    flex-grow: 1;
+    align-items: center;
+    flex-direction: column;
+    justify-content: center;
 }
 
 .Categories-btn {
