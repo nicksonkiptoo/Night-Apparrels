@@ -3,6 +3,18 @@
     padding: 0;
     box-sizing: border-box;
 }
+
+body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    box-sizing: border-box;
+}
+
+main {
+    padding: 20px;
+    flex: 1;
+}
 header {
     background-color: black;
     text-align: center;
@@ -92,6 +104,19 @@ header {
     text-decoration: none;
     color: black;
 }
+.nav-btns{
+    background-color: black;
+    border-radius: 10px;
+    text-align: center;
+}
+.nav-btns a{
+    color: white;
+    text-decoration: none;
+    padding: 20px;
+}
+.nav-btns a:hover{
+    color: red;
+}
 .login {
  width: 100px;
  height: 30px;
@@ -116,4 +141,20 @@ fieldset{
     border: 1px solid white;
     border-radius: 5px;
     padding: 10px;
+}
+.footer {
+    text-align: center;
+    color: white;
+    padding: 5px;
+    background-color: black;
+}
+.footer-btn{
+    width: 100px;
+    height: 30px;
+    background-color: red;
+    color: black;
+    border-radius: 10px;
+}
+.footer-btn:hover{
+    background-color: white;
 }
